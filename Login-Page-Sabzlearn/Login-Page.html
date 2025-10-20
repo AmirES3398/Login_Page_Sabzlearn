@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ثبت نام در سایت</title>
+    <link rel="stylesheet" href="Project-Content/styles/app.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="Project-Content/images/sabz-fav.png"
+    />
+  </head>
+  <body>
+    <form action="">
+      <div>
+        <img src="Project-Content/images/logo.png" alt="لوگو سایت سبزلرن" />
+      </div>
+      <br />
+      <div>
+        <input
+          type="text"
+          name="username"
+          required
+          autofocus
+          placeholder="نام مستعار"
+        />
+      </div>
+      <br />
+      <div>
+        <input type="email" name="Email" required placeholder="ایمیل" />
+      </div>
+      <br />
+      <div>
+        <input
+          type="password"
+          name="Password"
+          maxlength="8"
+          required
+          placeholder="رمز عبور"
+        />
+        <br />
+        <input
+          type="password"
+          name="Password_confirm"
+          maxlength="8"
+          required
+          placeholder="تکرار رمز عبور"
+        />
+      </div>
+      <br />
+      <div>
+        <input type="checkbox" required id="Rules" name="accept_roles" />
+        <label for="Rules"
+          >شرایط و قوانین سایت <a href="#">سبزلرن</a> را میپذیرم</label
+        >
+      </div>
+      <br />
+      <div>
+        <button type="submit">ثبت نام</button>
+        <!--<input type]="submit" value="ثبت نام">-->
+      </div>
+    </form>
+  </body>
+</html>
